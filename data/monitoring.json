@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-02T04:27:02+00:00",
+  "checked_at_utc": "2026-12-03T09:00:30+00:00",
   "schedule_utc": "07:17, 19:17 daily",
   "sources": {
     "mongolia_lignite": {
       "status": "ok",
       "latest_source_url": "https://mrpam.gov.mn/en/news/international-market-price-information-for-exported-mineral-products-66",
       "latest_period_end": "2026-10-31",
-      "source_sha256": "6ed4c9cd8ac0eb3c02693b73d4a30f07fbf87de9f384f631512db3f5c97f7798",
+      "source_sha256": "ec42bf382e93b7140b253699bab1a3fd9a0acf91b5d768700570f16a3994de1f",
       "pending": [
         {
           "url": "https://mrpam.gov.mn/en/news/international-market-price-information-for-exported-mineral-products-67",
@@ -16,15 +16,20 @@
         }
       ],
       "message": "已检查官方目录并复核库内最近一期价格。新公告经审核后入库。",
-      "last_attempt_utc": "2026-12-02T04:27:02+00:00",
-      "last_success_utc": "2026-12-02T04:27:02+00:00"
+      "last_attempt_utc": "2026-12-03T09:00:30+00:00",
+      "last_success_utc": "2026-12-03T09:00:30+00:00"
     },
     "indonesia_hba": {
       "status": "ok",
       "latest_source_url": "https://esdm.go.id/id/media-center/arsip-berita/hba-november-turun-tipis-harga-batu-bara-kalori-rendah-justru-naik",
       "latest_period_end": "2026-11-14",
-      "source_sha256": "763e99c19383df88a9c7821a53195fa81fdebbcf096fd01401583c996720ad24",
+      "source_sha256": "17222ef02dc5d65f8f74754e4d7e9cca4d4728d69d945b2e4ed948f26f26639d",
       "pending": [
+        {
+          "url": "https://esdm.go.id/id/media-center/arsip-berita/awali-desember-2026-harga-batu-bara-acuan-menguat-jadi-usd-13601-per-ton",
+          "published_on": "2026-12-02",
+          "status": "pending_review"
+        },
         {
           "url": "https://esdm.go.id/id/media-center/arsip-berita/hba-periode-kedua-november-2026-naik-415-persen-jadi-usd-13081-per-ton",
           "published_on": "2026-11-16",
@@ -32,8 +37,8 @@
         }
       ],
       "message": "已检查官方目录并复核库内最近一期价格。新公告经审核后入库。",
-      "last_attempt_utc": "2026-12-02T04:27:02+00:00",
-      "last_success_utc": "2026-12-02T04:27:02+00:00"
+      "last_attempt_utc": "2026-12-03T09:00:30+00:00",
+      "last_success_utc": "2026-12-03T09:00:30+00:00"
     }
   }
 }
