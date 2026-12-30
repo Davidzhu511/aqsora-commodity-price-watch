@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-29T15:46:16+00:00",
+  "checked_at_utc": "2026-12-30T00:36:50+00:00",
   "schedule_utc": "07:17, 19:17 daily",
   "sources": {
     "mongolia_lignite": {
       "status": "ok",
       "latest_source_url": "https://mrpam.gov.mn/en/news/international-market-price-information-for-exported-mineral-products-66",
       "latest_period_end": "2026-10-31",
-      "source_sha256": "3668c865ed1db8f439248f320839c46686b1cb3bc7389803c49e48ea90beb359",
+      "source_sha256": "735ee1a07f0f894d1da4e7f3aa4f0083ee5e8e80d590f2255559c3bce2263edc",
       "pending": [
         {
           "url": "https://mrpam.gov.mn/en/news/international-market-price-information-for-exported-mineral-products-68",
@@ -21,14 +21,14 @@
         }
       ],
       "message": "已检查官方目录并复核库内最近一期价格。新公告经审核后入库。",
-      "last_attempt_utc": "2026-12-29T15:46:16+00:00",
-      "last_success_utc": "2026-12-29T15:46:16+00:00"
+      "last_attempt_utc": "2026-12-30T00:36:50+00:00",
+      "last_success_utc": "2026-12-30T00:36:50+00:00"
     },
     "indonesia_hba": {
       "status": "ok",
       "latest_source_url": "https://esdm.go.id/id/media-center/arsip-berita/hba-november-turun-tipis-harga-batu-bara-kalori-rendah-justru-naik",
       "latest_period_end": "2026-11-14",
-      "source_sha256": "42218bd9449517e0cab10ecf5dae43f14c7383d1ea721af1a4fd28c864d4a853",
+      "source_sha256": "ea03e26963cb613a2c1edbbd1095fbaa8b1bb66c0f6358e74b6bdd24ca6bada8",
       "pending": [
         {
           "url": "https://esdm.go.id/id/media-center/arsip-berita/hba-desember-2026-tembus-usd13648-per-ton-tertinggi-dalam-tiga-tahun-terakhir",
@@ -47,8 +47,8 @@
         }
       ],
       "message": "已检查官方目录并复核库内最近一期价格。新公告经审核后入库。",
-      "last_attempt_utc": "2026-12-29T15:46:16+00:00",
-      "last_success_utc": "2026-12-29T15:46:16+00:00"
+      "last_attempt_utc": "2026-12-30T00:36:50+00:00",
+      "last_success_utc": "2026-12-30T00:36:50+00:00"
     }
   }
 }
