@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2027-01-02T00:41:48+00:00",
+  "checked_at_utc": "2027-01-02T14:27:26+00:00",
   "schedule_utc": "07:17, 19:17 daily",
   "sources": {
     "mongolia_lignite": {
       "status": "ok",
       "latest_source_url": "https://mrpam.gov.mn/en/news/international-market-price-information-for-exported-mineral-products-66",
       "latest_period_end": "2026-10-31",
-      "source_sha256": "bedc8f6a5067f5092765681d1c043d87215558317e7fd872c6a7f98b56f027e6",
+      "source_sha256": "b79c788796fe63769154a0c276fa1ae96fe5cdf47bbf3e79bccf68e0393125ef",
       "pending": [
         {
           "url": "https://mrpam.gov.mn/en/news/international-market-price-information-for-exported-mineral-products-68",
@@ -21,15 +21,20 @@
         }
       ],
       "message": "已检查官方目录并复核库内最近一期价格。新公告经审核后入库。",
-      "last_attempt_utc": "2027-01-02T00:41:48+00:00",
-      "last_success_utc": "2027-01-02T00:41:48+00:00"
+      "last_attempt_utc": "2027-01-02T14:27:26+00:00",
+      "last_success_utc": "2027-01-02T14:27:26+00:00"
     },
     "indonesia_hba": {
       "status": "ok",
       "latest_source_url": "https://esdm.go.id/id/media-center/arsip-berita/hba-november-turun-tipis-harga-batu-bara-kalori-rendah-justru-naik",
       "latest_period_end": "2026-11-14",
-      "source_sha256": "679a7bc7f43a907a334a5517d014e38b1dbf9705d157a3631a31124c7dca40df",
+      "source_sha256": "da00bb24ca49c8398f04051fd3b460262e8139a6195ad55ab09a99c988976b90",
       "pending": [
+        {
+          "url": "https://esdm.go.id/id/media-center/arsip-berita/hba-januari-2027-naik-ke-usd14050-per-ton-tertinggi-sejak-agustus-2023",
+          "published_on": "2027-01-02",
+          "status": "pending_review"
+        },
         {
           "url": "https://esdm.go.id/id/media-center/arsip-berita/hba-desember-2026-tembus-usd13648-per-ton-tertinggi-dalam-tiga-tahun-terakhir",
           "published_on": "2026-12-15",
@@ -47,8 +52,8 @@
         }
       ],
       "message": "已检查官方目录并复核库内最近一期价格。新公告经审核后入库。",
-      "last_attempt_utc": "2027-01-02T00:41:48+00:00",
-      "last_success_utc": "2027-01-02T00:41:48+00:00"
+      "last_attempt_utc": "2027-01-02T14:27:26+00:00",
+      "last_success_utc": "2027-01-02T14:27:26+00:00"
     }
   }
 }
